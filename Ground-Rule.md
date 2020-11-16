@@ -77,7 +77,7 @@ https://junwoo45.github.io/2020-02-06-commit_template/
 
 ## 브랜치 관리 전략
 
-- develop/server, develop/client, develop/ios 분리해서 관리하기
+- develop/server, develop/web, develop/ios 분리해서 관리하기
 
 ![](https://i.imgur.com/NUzyMU3.png)
 
@@ -90,11 +90,61 @@ https://junwoo45.github.io/2020-02-06-commit_template/
 
 ### WEB
 
-- a
+- BE 파일이름은 .으로 모델과 기능을 구문하여 사용 
+    - ex) issue.controller.js
+- Class 대문자로 시작하는 `PascalCase`
+
+- 파일, 변수이름은 소문자로 시작하고 `camelCase`
+
+- 폴더 이름 `snake_case`
+- DB 테이블명, 어트리뷰트명 `snake_case` 사용
+
+```
+- Prettier
+    {
+        "singleQuote": true,
+        "tabWidth": 2,
+        "trailingComma": "es5",
+        "bracketSpacing": true,
+        "printWidth": 100
+    }
+- ESLint airbnb style guide 사용
+- 환경설정 파일에 규칙 추가로 커스텀
+- early 리턴 권장
+    {
+        if(){
+            return ...;
+        }
+        ...
+        ...
+        ...
+        return ...;
+    }
+- if 사용시 중괄호{} 필수
+- 변수 및 함수명은 길어지더라도 구체적으로 작성
+- 삼항 연산자 사용을 권장하나 코드가 과도하게 길어질 시 코드 분리
+- 중첩 삼항 연산자는 지양
+- 구조분해 할당 적극 활용
+    {
+        const {a, b, c} = req.body
+    }
+```
+
+
+Vue
+javascript
+MySQL, Redis, SQLite
+Express
+
+테스트... JEST
+GitHub Action, 
+Server 자동배포,
+
+
 
 ### IOS
 
-- a
+- https://github.com/StyleShare/swift-style-guide
 
 ## 질문사항
 
@@ -102,3 +152,4 @@ https://junwoo45.github.io/2020-02-06-commit_template/
 - 웨일브라우저API에서 어떤 정보를 받아올 수 있는지 궁금
 - 웨일에 확장앱으로 최종적으로 등록하는 것인지...
 - ios 요구사항에 오픈소스 사용불가라고 하는데  swiftlint 도 사용하면 안될까요?
+- rxswift 와 mvvm 써보면 어떨까요

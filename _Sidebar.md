@@ -1,9 +1,72 @@
-### [🏡 Home](https://github.com/boostcamp-2020/Project04-A-Whale/wiki)
+## 💒 Home
+[Home](home)
 
-### Ground Role
-[팀 그라운드롤](https://github.com/boostcamp-2020/Project04-A-Whale/wiki/Ground-Rule)
+## 🐈 Global
+[팀 그라운드 룰](team_ground_rule)
 
-### 회의록
-[1주차 회의록](https://github.com/boostcamp-2020/Project04-A-Whale/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
+[프로젝트 설계](프로젝트_설계)
 
-### [Feature List](https://github.com/boostcamp-2020/Project04-A-Whale/wiki/Feature-List)
+[Github 사용 규칙](Github_사용_규칙)
+
+[코딩 컨벤션](코딩_컨벤션)
+
+## 🏃‍♀️ 데일리 스크럼 기록
+
+[Week 1](스크럼_기록_w1)
+
+[Week 2](스크럼_기록_w2)
+
+[Week 3](스크럼_기록_w3)
+
+## 📝 스프린트 회의록
+
+<details>
+  <summary>Week 1</summary>
+  <ul>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week1_Day1_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day1</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week1_Day2_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day2</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week1_Day3_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day3</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week1_Day4_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day4</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>Week 2</summary>
+  <ul>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week2_Day1_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day1</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week2_Day2_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day2</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week2_Day3_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day3</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week2_Day4_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day4</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>Week 3</summary>
+  <ul>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week3_Day1_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day1</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week3_Day2_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day2</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week3_Day3_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day3</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week3_Day4_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day4</a></li>
+  </ul>
+</details>
+
+## 🌙 팀 회고록
+
+[Week 1](그룹회고_w1)
+
+[Week 2](그룹회고_w2)
+
+[Week 3](그룹회고_w3)
+
+## 🕵️‍♂️ 피어세션
+
+[Week 1](피어세션_w1)
+
+[Week 2](피어세션_w2)
+
+[Week 3](피어세션_w3)
+
+## 📚 기술 관련 공유
+
+[React로 사고하기](React로_사고하기)
+

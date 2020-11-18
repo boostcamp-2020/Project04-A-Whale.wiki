@@ -13,6 +13,7 @@
 ## 📝 프로젝트 설계
 
 [Feature List](Feature_List)
+
 [DB 스키마](DB_스키마)
 
 ## 🏃‍♀️ 데일리 스크럼 기록

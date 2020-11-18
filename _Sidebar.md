@@ -1,5 +1,5 @@
 ## 💒 Home
-[Home](home)
+[Home](Home)
 
 ## 🐈 Global
 [팀 그라운드 룰](team_ground_rule)

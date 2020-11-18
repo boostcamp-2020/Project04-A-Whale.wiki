@@ -2,8 +2,6 @@
 [Home](Home)
 
 ## 🐈 Ground Rule
-[DB 스키마](DB_스키마)
-
 [커밋 컨벤션](커밋_컨벤션)
 
 [PR 컨벤션](PR_컨벤션)

@@ -1,7 +1,7 @@
 ## 💒 Home
 [Home](Home)
 
-## 🐈 Ground Rule
+## 👀 Ground Rule
 [커밋 컨벤션](커밋_컨벤션)
 
 [PR 컨벤션](PR_컨벤션)

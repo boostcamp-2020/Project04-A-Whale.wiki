@@ -1,13 +1,5 @@
 # 웨일 브라우저 확장앱과 연동된 지능형 할일관리 서비스 개발 A 그라운드 룰
 
-
-![](https://i.imgur.com/IUsNz5Z.png)
-![](https://i.imgur.com/MWa4xkc.png)
-
-## 작업 시간
-
-
-
 ## 커밋 컨벤션
 https://junwoo45.github.io/2020-02-06-commit_template/
 

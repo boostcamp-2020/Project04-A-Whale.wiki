@@ -4,8 +4,6 @@
 ## 🐈 Ground Rule
 [DB 스키마](DB_스키마)
 
-[Github 사용 규칙](Github_사용_규칙)
-
 [커밋 컨벤션](커밋_컨벤션)
 
 [PR 컨벤션](PR_컨벤션)

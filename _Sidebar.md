@@ -18,7 +18,7 @@
 
 [Backlog](Backlog)
 
-[DB 스키마](DB_스키마)
+[DB Schema](DB_Schema)
 
 [API 문서](API_문서)
 

@@ -14,6 +14,10 @@
 
 [Feature List](Feature_List)
 
+[기획서](https://docs.google.com/presentation/d/1HokGxxE4WW5LDDDHfFl1EMMM1W0ljfdFtJHo3DeJcjk/edit?usp=sharing)
+
+[Backlog](Backlog)
+
 [DB 스키마](DB_스키마)
 
 [API 문서](API_문서)

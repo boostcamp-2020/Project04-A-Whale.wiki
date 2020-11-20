@@ -10,7 +10,7 @@
 [Backlog](https://docs.google.com/spreadsheets/d/1EWaRdpY78SI7o389F9uLNgh8nSPvwPw1w0MIu-sZG04/edit?ts=5fb5fade#gid=211076120)
 
 ## 🛠 기술 공유
-[0] [React로 사고하기](https://github.com/boostcamp-2020/IssueTracker-28/wiki/React%EB%A1%9C_%EC%82%AC%EA%B3%A0%ED%95%98%EA%B8%B0)  
+[0] [RxSwift + MVVM](RxSwift_MVVM)  
 
 ## 📖 스터디
 [스터디](https://www.notion.so/Project04-A-Whale-33d92a50f8fc4fb6b775bc6ebb7b7e8e)

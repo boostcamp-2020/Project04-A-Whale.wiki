@@ -22,6 +22,8 @@
 
 [API 문서](API_문서)
 
+[기술 스택](https://github.com/boostcamp-2020/Project04-A-Whale/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+
 ## 🏃‍♀️ 데일리 스크럼 기록
 
 [Week 1](1주차_스크럼_회의)

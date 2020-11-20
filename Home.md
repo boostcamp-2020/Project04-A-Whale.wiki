@@ -6,7 +6,11 @@
 | <img src="https://avatars2.githubusercontent.com/u/31726630?s=460&u=609a36979d0ed89f2e25be15fd3fcd51ba68a623&v=4" width=400px alt="_"/> | <img src="https://avatars1.githubusercontent.com/u/57934461?s=460&v=4" width=400px alt="_"/> | <img src="https://avatars1.githubusercontent.com/u/48170519?s=460&v=4" width=400px alt="_"/> | <img src="https://avatars0.githubusercontent.com/u/46799722?s=460&u=0e4c029dbebe0c3e9a27ac891f20a9789c82feee&v=4" width=400px alt="_"> | <img src="https://avatars2.githubusercontent.com/u/39231606?s=400&u=cf3abd7e53b9ce634fffe6dc8d13ff10935ae183&v=4" width=400px alt="_"> |
 |iOS <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px>|iOS <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px>|FE&BE <img src="https://y0c.github.io/images/js.png" width=15px>|FE&BE <img src="https://y0c.github.io/images/js.png" width=15px>|FE&BE <img src="https://y0c.github.io/images/js.png" width=15px>|
 
+## 📚 Backlog
+[Backlog](https://docs.google.com/spreadsheets/d/1EWaRdpY78SI7o389F9uLNgh8nSPvwPw1w0MIu-sZG04/edit?ts=5fb5fade#gid=211076120)
+
+## 🛠 기술 공유
+[0] [React로 사고하기](https://github.com/boostcamp-2020/IssueTracker-28/wiki/React%EB%A1%9C_%EC%82%AC%EA%B3%A0%ED%95%98%EA%B8%B0)  
+
 ## 📖 스터디
 [스터디](https://www.notion.so/Project04-A-Whale-33d92a50f8fc4fb6b775bc6ebb7b7e8e)
-
-## 🛠 기술 공유 

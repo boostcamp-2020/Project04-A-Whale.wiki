@@ -1,5 +1,7 @@
 🐳whale 확장앱과 연동된 지능형 할일관리 서비스 개발📝
 
+# 올해는 꼭!
+
 ## 👩‍👩‍👧‍👦Members
 |  [S014\_남기범](https://github.com/NamKiBeom)  |  [S048\_전재열](https://github.com/jayten42)  |  [J130\_윤준성](https://github.com/mistercle)  |  [J174\_장규영](https://github.com/jangky000)  |  [J216\_한예지](https://github.com/yeji9175)  |
 | :----------: |  :--------:  |  :---------: |  :---------: | :---------: |

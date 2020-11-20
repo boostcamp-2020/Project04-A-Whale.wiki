@@ -16,9 +16,7 @@
 
 [기획서](https://docs.google.com/presentation/d/1HokGxxE4WW5LDDDHfFl1EMMM1W0ljfdFtJHo3DeJcjk/edit?usp=sharing)
 
-[Web Backlog](https://docs.google.com/spreadsheets/d/1EWaRdpY78SI7o389F9uLNgh8nSPvwPw1w0MIu-sZG04/edit?usp=sharing)
-
-[iOS Backlog]()
+[Backlog](https://docs.google.com/spreadsheets/d/1EWaRdpY78SI7o389F9uLNgh8nSPvwPw1w0MIu-sZG04/edit?usp=sharing)
 
 [DB Schema](DB_Schema)
 

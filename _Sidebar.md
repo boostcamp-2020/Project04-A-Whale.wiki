@@ -53,6 +53,9 @@
 [Week 3](피어세션_w3)
 
 ## 📚 기술 관련 공유
+
 [RxSwift+MVVM](RxSwift_MVVM)
 
 [widgetKit](iOS_WidgetKit)
+
+## 💡 truble shooting

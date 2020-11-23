@@ -1,5 +1,5 @@
 - PR 하나에 commit 하나만 보내는 것은 지양해야 한다.
-- CLIENT, SERVER, IOS 표기하기 
+- WEB, SIDEBAR, SERVER, IOS 표기하기 
 - FIX인 경우에만 FIX를 추가
 
 ```

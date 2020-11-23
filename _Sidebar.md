@@ -59,3 +59,5 @@
 [widgetKit](iOS_WidgetKit)
 
 ## 💡 truble shooting
+
+[디자인 패턴 선택 및 기술선택](디자인 패턴 선택 및 기술선택)

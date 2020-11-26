@@ -61,3 +61,5 @@
 ## 💡 truble shooting
 
 [디자인패턴선택 및 기술선택](디자인패턴선택_기술선택)
+
+[Architecture 설계](Architecture_설계)

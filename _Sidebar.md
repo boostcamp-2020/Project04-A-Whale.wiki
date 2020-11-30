@@ -58,6 +58,8 @@
 
 [widgetKit](iOS_WidgetKit)
 
+[Sequelize 사용법](Sequelize_사용법)
+
 ## 💡 truble shooting
 
 [디자인패턴선택 및 기술선택](디자인패턴선택_기술선택)

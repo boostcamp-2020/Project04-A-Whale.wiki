@@ -13,7 +13,7 @@
 
 ## 🛠 기술 공유
 [0] [RxSwift + MVVM](RxSwift_MVVM)  
-[1] [widgetKit](widgetKit)  
+[1] [widgetKit](iOS_WidgetKit)  
 [2] [Sequelize 사용법](Sequelize_사용법)  
 
 ## 📖 스터디

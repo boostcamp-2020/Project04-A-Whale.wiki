@@ -13,6 +13,8 @@
 
 ## 🛠 기술 공유
 [0] [RxSwift + MVVM](RxSwift_MVVM)  
+[1] [WidgetKit](WidgetKit)  
+[2] [Sequelize 사용법](Sequelize_사용법)  
 
 ## 📖 스터디
 [스터디](https://www.notion.so/Project04-A-Whale-33d92a50f8fc4fb6b775bc6ebb7b7e8e)

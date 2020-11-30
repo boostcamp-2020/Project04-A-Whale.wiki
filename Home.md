@@ -15,6 +15,7 @@
 [0] [RxSwift + MVVM](RxSwift_MVVM)  
 [1] [widgetKit](iOS_WidgetKit)  
 [2] [Sequelize 사용법](Sequelize_사용법)  
+[3] [리덕스 미들웨어를 통한 비동기 작업 관리](리덕스_미들웨어를_통한_비동기_작업_관리)  
 
 ## 📖 스터디
 [스터디](https://www.notion.so/Project04-A-Whale-33d92a50f8fc4fb6b775bc6ebb7b7e8e)

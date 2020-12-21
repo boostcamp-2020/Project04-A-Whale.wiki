@@ -66,6 +66,8 @@
 
 [리덕스 미들웨어를 통한 비동기 작업 관리](리덕스_미들웨어를_통한_비동기_작업_관리)
 
+[기타 기술 공유](https://www.notion.so/Project04-A-Whale-33d92a50f8fc4fb6b775bc6ebb7b7e8e)
+
 ## 💡 truble shooting
 
 [디자인패턴선택 및 기술선택](디자인패턴선택_기술선택)
